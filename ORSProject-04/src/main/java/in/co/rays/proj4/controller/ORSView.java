@@ -40,6 +40,12 @@ public interface ORSView {
 	public String EVENT_VIEW = PAGE_FOLDER + "/EventView.jsp";
 	public String EVENT_LIST_VIEW = PAGE_FOLDER + "/EventListView.jsp";
 
+	public String GYM_MEMBER_VIEW = PAGE_FOLDER + "/GymMemberView.jsp";
+	public String GYM_MEMBER_LIST_VIEW = PAGE_FOLDER + "/GymMemberListView.jsp";
+
+	public String FOOD_ORDER_VIEW = PAGE_FOLDER + "/FoodOrderView.jsp";
+	public String FOOD_ORDER_LIST_VIEW = PAGE_FOLDER + "/FoodOrderListView.jsp";
+
 	public String ERROR_CTL = "/ctl/MarksheetCtl";
 
 	public String MARKSHEET_CTL = APP_CONTEXT + "/ctl/MarksheetCtl";
@@ -76,6 +82,12 @@ public interface ORSView {
 	public String EVENT_CTL = APP_CONTEXT + "/ctl/EventCtl";
 	public String EVENT_LIST_CTL = APP_CONTEXT + "/ctl/EventListCtl";
 	public String EVENT_REPORT_CTL = APP_CONTEXT + "/ctl/EventReportCtl";
+
+	public String GYM_MEMBER_CTL = APP_CONTEXT + "/ctl/GymMemberCtl";
+	public String GYM_MEMBER_LIST_CTL = APP_CONTEXT + "/ctl/GymMemberListCtl";
+
+	public String FOOD_ORDER_CTL = APP_CONTEXT + "/ctl/FoodOrderCtl";
+	public String FOOD_ORDER_LIST_CTL = APP_CONTEXT + "/ctl/FoodOrderListCtl";
 
 	public String STUDENT_REPORT_CTL = APP_CONTEXT + "/ctl/StudentReportCtl";
 	public String COLLEGE_REPORT_CTL = APP_CONTEXT + "/ctl/CollegeReportCtl";

@@ -539,7 +539,7 @@
 						role="button" data-bs-toggle="dropdown" aria-expanded="false">
 							<i class="bi bi-book"></i> Module
 					</a>
-					
+
 
 						<ul class="dropdown-menu dropdown-menu-dark"
 							aria-labelledby="moduleDropdown">
@@ -553,6 +553,32 @@
 							<li><a class="dropdown-item"
 								href="<%=ORSView.EVENT_LIST_CTL%>"> <i
 									class="bi bi-list-ul me-2"></i> Event List
+
+							</a></li>
+
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.GYM_MEMBER_CTL%>"> <i
+									class="bi bi-plus-circle me-2"></i> Add Gym Member
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.GYM_MEMBER_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Gym Member List
+
+							</a></li>
+
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.FOOD_ORDER_CTL%>"> <i
+									class="bi bi-plus-circle me-2"></i> Add Food Order
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.FOOD_ORDER_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Food Order List
 
 							</a></li>
 

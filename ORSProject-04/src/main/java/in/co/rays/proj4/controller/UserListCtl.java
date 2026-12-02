@@ -29,17 +29,19 @@ public class UserListCtl extends BaseListCtl<UserBean, UserModel> {
 	 *
 	 * @param request the HTTP request
 	 */
-	@Override
-
-	protected void preload(HttpServletRequest request) {
-
-		UserModel model = new UserModel();
-
-		List<UserBean> userlist = model.search(null, 0, 0);
-
-		request.setAttribute("userList", userlist);
-
-	}
+	/*
+	 * @Override
+	 * 
+	 * protected void preload(HttpServletRequest request) {
+	 * 
+	 * UserModel model = new UserModel();
+	 * 
+	 * List<UserBean> userlist = model.search(null, 0, 0);
+	 * 
+	 * request.setAttribute("userList", userlist);
+	 * 
+	 * }
+	 */
 
 	/**
 	 * Populates a UserBean with user search criteria from the HTTP request.

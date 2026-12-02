@@ -24,7 +24,7 @@
     <%
     String succ = ServletUtility.getSuccessMessage(request);
     String error = ServletUtility.getErrorMessage(request);
-    List<StudentBean> list = ServletUtility.getList(request);
+    List<CollegeBean> list = ServletUtility.getList(request);
     %>
 
     <%@ include file="Header.jsp"%>

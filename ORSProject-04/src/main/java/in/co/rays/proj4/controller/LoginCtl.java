@@ -16,9 +16,9 @@ import jakarta.servlet.http.HttpServletResponse;
 import jakarta.servlet.http.HttpSession;
 
 /**
- * Controller responsible for handling user login and logout operations.
- * It validates user credentials, authenticates users, and manages user
- * session information.
+ * Controller responsible for handling user login and logout operations. It
+ * validates user credentials, authenticates users, and manages user session
+ * information.
  *
  * @author Nirmal Fayake
  * @version 1.0
@@ -46,20 +46,28 @@ public class LoginCtl extends BaseCtl<UserBean, UserModel> {
 		if (DataValidator.isNull(request.getParameter("login"))) {
 			request.setAttribute("login", "login is required");
 			pass = false;
-		}
+		} /*
+			 * else if (!DataValidator.isEmail(request.getParameter("login"))) {
+			 * request.setAttribute("login", "Login is not in valid format"); pass = false;
+			 * }
+			 */
 
 		if (DataValidator.isNull(request.getParameter("password"))) {
 			request.setAttribute("password", "password is required");
 			pass = false;
-		}
+		} /*
+			 * else if (!DataValidator.isPassword(request.getParameter("password"))) {
+			 * request.setAttribute("password", "Password is not in valid format"); pass =
+			 * false; }
+			 */
 
 		return pass;
 
 	}
 
 	/**
-	 * Handles GET requests for the login page and performs logout when an
-	 * operation parameter is provided.
+	 * Handles GET requests for the login page and performs logout when an operation
+	 * parameter is provided.
 	 *
 	 * @param request  the HTTP request
 	 * @param response the HTTP response
@@ -83,7 +91,8 @@ public class LoginCtl extends BaseCtl<UserBean, UserModel> {
 	}
 
 	/**
-	 * Populates a UserBean with login and password values received from the request.
+	 * Populates a UserBean with login and password values received from the
+	 * request.
 	 *
 	 * @param request the HTTP request containing user credentials
 	 * @return the populated UserBean
@@ -101,8 +110,8 @@ public class LoginCtl extends BaseCtl<UserBean, UserModel> {
 	}
 
 	/**
-	 * Processes the login request, authenticates the user, and stores user and
-	 * role information in the session after successful authentication.
+	 * Processes the login request, authenticates the user, and stores user and role
+	 * information in the session after successful authentication.
 	 *
 	 * @param request  the HTTP request containing login details
 	 * @param response the HTTP response used to send the result

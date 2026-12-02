@@ -1,9 +1,11 @@
 package in.co.rays.proj4.controller;
 
 import java.io.IOException;
+import java.util.ArrayList;
 
 import in.co.rays.proj4.bean.BaseBean;
 import in.co.rays.proj4.bean.UserBean;
+import in.co.rays.proj4.exception.ApplicationException;
 import in.co.rays.proj4.exception.DuplicateRecordException;
 import in.co.rays.proj4.model.BaseModel;
 import in.co.rays.proj4.util.DataUtility;
@@ -36,10 +38,7 @@ import jakarta.servlet.http.HttpServletResponse;
  * @version 1.0
  */
 
-
 public abstract class BaseCtl<B extends BaseBean, M extends BaseModel> extends HttpServlet {
-
-	
 
 	public static final String OP_SAVE = "Save";
 	public static final String OP_CANCEL = "Cancel";
@@ -207,27 +206,36 @@ public abstract class BaseCtl<B extends BaseBean, M extends BaseModel> extends H
 	@Override
 	protected void service(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
-		System.out.println("service method");
 
-		// preload
-		preload(request);
+		try {
 
-		// equalsIgnoreCase Case Sensitive hoti hai
+			System.out.println("service method");
 
-		// Email
-		getMessageSource(request);
+			// preload
+			preload(request);
 
-		if ("POST".equalsIgnoreCase(request.getMethod()) && validate(request) == false) {
+			// equalsIgnoreCase Case Sensitive hoti hai
 
-			// View pe get krne ke liye
-			BaseBean bean = populateBean(request);
-			ServletUtility.setBean(bean, request);
+			// Email
+			getMessageSource(request);
 
+			if ("POST".equalsIgnoreCase(request.getMethod()) && validate(request) == false) {
+
+				// View pe get krne ke liye
+				BaseBean bean = populateBean(request);
+				ServletUtility.setBean(bean, request);
+
+				ServletUtility.forward(getView(), request, response);
+				return;
+			}
+
+			super.service(request, response);
+
+		} catch (ApplicationException e) {
+			setDefaultField(request);
+			ServletUtility.setErrorMessage("database service is down", request);
 			ServletUtility.forward(getView(), request, response);
-			return;
 		}
-
-		super.service(request, response);
 	}
 
 	/**
@@ -256,4 +264,11 @@ public abstract class BaseCtl<B extends BaseBean, M extends BaseModel> extends H
 		return messagesource;
 	}
 
+	public void setDefaultField(HttpServletRequest request) {
+		ServletUtility.setPageNo(1, request);
+		ServletUtility.setPageSize(5, request);
+		ServletUtility.setList(new ArrayList<BaseBean>(), request);
+		request.setAttribute("nextList", new ArrayList<BaseBean>());
+		request.setAttribute("roleList", new ArrayList<BaseBean>());
+	}
 }

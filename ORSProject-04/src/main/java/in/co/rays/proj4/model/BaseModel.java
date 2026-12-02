@@ -114,7 +114,7 @@ public abstract class BaseModel<T extends BaseBean> { // T ka meaning Generic Ty
 	 * @param id the primary key of the record to delete
 	 */
 	// Delete Method
-	public void delete(int id) {
+	public void delete(int id) throws DatabaseException {
 		Connection conn = null;
 
 		try {
@@ -135,6 +135,8 @@ public abstract class BaseModel<T extends BaseBean> { // T ka meaning Generic Ty
 			e.printStackTrace();
 			JDBCDataSource.trnRollBack(conn);
 
+			throw new ApplicationException("excpetion in delete");
+
 		} finally {
 			JDBCDataSource.closeConnection(conn);
 		}
@@ -146,7 +148,7 @@ public abstract class BaseModel<T extends BaseBean> { // T ka meaning Generic Ty
 	 * @param id the primary key of the record to find
 	 * @return the matching bean, or null if no record is found
 	 */
-	public T findByPk(long id) {
+	public T findByPk(long id) throws ApplicationException {
 
 		Connection conn = null;
 		T bean = null;
@@ -170,6 +172,7 @@ public abstract class BaseModel<T extends BaseBean> { // T ka meaning Generic Ty
 		} catch (Exception e) {
 			log.error("Exception in finding record by ID: " + id, e);
 			e.printStackTrace();
+			throw new ApplicationException("excpetion in findByPk");
 		} finally {
 			JDBCDataSource.closeConnection(conn);
 		}
@@ -217,6 +220,7 @@ public abstract class BaseModel<T extends BaseBean> { // T ka meaning Generic Ty
 		} catch (Exception e) {
 			log.error("Exception in searching records", e);
 			e.printStackTrace();
+			throw new ApplicationException("excpetion in search");
 		} finally {
 			JDBCDataSource.closeConnection(conn);
 		}
@@ -259,6 +263,8 @@ public abstract class BaseModel<T extends BaseBean> { // T ka meaning Generic Ty
 		} catch (Exception e) {
 			log.error("Exception in finding record by unique column: " + column, e);
 			e.printStackTrace();
+
+			throw new ApplicationException("excpetion in findByUniqueColumn");
 		} finally {
 			JDBCDataSource.closeConnection(conn);
 		}

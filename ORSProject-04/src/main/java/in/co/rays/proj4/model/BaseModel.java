@@ -20,6 +20,7 @@ import in.co.rays.proj4.util.JDBCDataSource;
  * generic type T must extend BaseBean.
  *
  * @author Nirmal Fayake
+ * 
  * @version 1.0
  */
 public abstract class BaseModel<T extends BaseBean> { // T ka meaning Generic Type hai. BaseModel kisi bhi aise Bean ke

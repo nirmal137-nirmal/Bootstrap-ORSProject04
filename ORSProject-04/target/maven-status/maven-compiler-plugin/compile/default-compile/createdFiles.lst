@@ -36,6 +36,7 @@ in\co\rays\proj4\model\BaseModel.class
 in\co\rays\proj4\model\GymMemberModel.class
 in\co\rays\proj4\controller\UserRegistrationCtl.class
 in\co\rays\proj4\controller\BaseReportCtl.class
+in\co\rays\proj4\controller\ExamCtl.class
 in\co\rays\proj4\controller\EventCtl.class
 in\co\rays\proj4\util\EmailMessage.class
 in\co\rays\proj4\util\MessageSource.class
@@ -67,11 +68,15 @@ in\co\rays\proj4\exception\DuplicateRecordException.class
 in\co\rays\proj4\test\TestSMTP.class
 in\co\rays\proj4\test\TestCourseModel.class
 in\co\rays\proj4\controller\EventReportCtl.class
+in\co\rays\proj4\model\ExamModel.class
 in\co\rays\proj4\controller\CollegeListCtl.class
 in\co\rays\proj4\test\TestStudentModel.class
 in\co\rays\proj4\util\EmailUtility.class
+in\co\rays\proj4\bean\ExamBean.class
+in\co\rays\proj4\controller\ExamListCtl.class
 in\co\rays\proj4\controller\MyProfileCtl.class
 in\co\rays\proj4\model\UserModel.class
+in\co\rays\proj4\controller\ExamReportCtl.class
 in\co\rays\proj4\test\TestCollegeModel.class
 in\co\rays\proj4\model\MarksheetModel.class
 in\co\rays\proj4\bean\EventBean.class

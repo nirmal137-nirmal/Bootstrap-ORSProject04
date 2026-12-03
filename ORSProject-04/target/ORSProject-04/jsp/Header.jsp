@@ -583,10 +583,25 @@
 							</a></li>
 
 
-						</ul></li>
-					<%
-					}
-					%>
+
+							</a></li>
+					<li><a class="dropdown-item" href="<%=ORSView.EXAM_CTL%>">
+
+							<i class="bi bi-plus-circle me-2"></i> Add Exam
+
+					</a></li>
+
+					<li><a class="dropdown-item" href="<%=ORSView.EXAM_LIST_CTL%>">
+							<i class="bi bi-list-ul me-2"></i> Exam List
+
+					</a></li>
+
+
+				</ul>
+				</li>
+				<%
+				}
+				%>
 
 				</ul>
 

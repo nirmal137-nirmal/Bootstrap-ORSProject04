@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 
+<%@page import="in.co.rays.proj4.bean.CollegeBean"%>
 <%@page import="in.co.rays.proj4.util.HTMLUtility"%>
 <%@page import="java.util.HashMap"%>
 <%@page import="in.co.rays.proj4.bean.FacultyBean"%>
@@ -27,7 +28,7 @@
 	String succ = ServletUtility.getSuccessMessage(request);
 	String error = ServletUtility.getErrorMessage(request);
 
-	List<FacultyBean> facultylist = ServletUtility.getList(request);
+	List<CollegeBean> collegelist = ServletUtility.getList(request);
 
 	HashMap<String, String> map = new HashMap<String, String>();
 
@@ -231,7 +232,7 @@
 									class="bi bi-building-fill text-primary"></i>
 								</span>
 
-								<%=HTMLUtility.getList("collegeId", DataUtility.getStringData(bean.getCollegeId()), facultylist)%>
+								<%=HTMLUtility.getList("collegeId", DataUtility.getStringData(bean.getCollegeId()), collegelist)%>
 
 							</div>
 

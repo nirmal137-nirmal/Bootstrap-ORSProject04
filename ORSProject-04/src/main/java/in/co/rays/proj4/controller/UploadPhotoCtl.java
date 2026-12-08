@@ -155,6 +155,7 @@ public class UploadPhotoCtl extends HttpServlet {
 		try {
 
 			model.updatePhoto(id, fileName);
+			
 			ServletUtility.setSuccessMessage("photo upload successfully", request);
 
 			System.out.println("Photo uploaded successfully: " + fileName);

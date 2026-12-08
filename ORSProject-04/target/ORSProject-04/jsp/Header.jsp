@@ -531,9 +531,11 @@
 
 					<!-- ================= MODULE (Admin only) ================= -->
 
-					<%
+					<%-- <%
 					if (moduleMenu) {
 					%>
+
+
 					<li class="nav-item dropdown"><a
 						class="nav-link dropdown-toggle" href="#" id="moduleDropdown"
 						role="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -582,26 +584,104 @@
 
 							</a></li>
 
+							<li><a class="dropdown-item" href="<%=ORSView.EXAM_CTL%>">
 
+									<i class="bi bi-plus-circle me-2"></i> Add Exam
 
 							</a></li>
-					<li><a class="dropdown-item" href="<%=ORSView.EXAM_CTL%>">
 
-							<i class="bi bi-plus-circle me-2"></i> Add Exam
+							<li><a class="dropdown-item"
+								href="<%=ORSView.EXAM_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Exam List
 
-					</a></li>
+							</a></li>
 
-					<li><a class="dropdown-item" href="<%=ORSView.EXAM_LIST_CTL%>">
-							<i class="bi bi-list-ul me-2"></i> Exam List
+							<li><a class="dropdown-item" href="<%=ORSView.PRODUCT_CTL%>">
 
-					</a></li>
+									<i class="bi bi-plus-circle me-2"></i> Add Product
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.PRODUCT_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Product List
+
+							</a></li>
 
 
-				</ul>
-				</li>
-				<%
-				}
-				%>
+						</ul></li>
+					<%
+					}
+					%>
+
+				</ul> --%>
+
+
+					<%
+					if (moduleMenu) {
+					%>
+
+					<li class="nav-item dropdown"><a
+						class="nav-link dropdown-toggle" href="#" id="moduleDropdown"
+						role="button" data-bs-toggle="dropdown" aria-expanded="false">
+							<i class="bi bi-book"></i> Module
+					</a>
+
+						<ul class="dropdown-menu dropdown-menu-dark"
+							aria-labelledby="moduleDropdown">
+
+							<!-- Event -->
+							<li><a class="dropdown-item" href="<%=ORSView.EVENT_CTL%>">
+									<i class="bi bi-plus-circle me-2"></i> Add Event
+							</a></li>
+							<li><a class="dropdown-item"
+								href="<%=ORSView.EVENT_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Event List
+							</a></li>
+
+							<!-- Gym Member -->
+							<li><a class="dropdown-item"
+								href="<%=ORSView.GYM_MEMBER_CTL%>"> <i
+									class="bi bi-plus-circle me-2"></i> Add Gym Member
+							</a></li>
+							<li><a class="dropdown-item"
+								href="<%=ORSView.GYM_MEMBER_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Gym Member List
+							</a></li>
+
+							<!-- Food Order -->
+							<li><a class="dropdown-item"
+								href="<%=ORSView.FOOD_ORDER_CTL%>"> <i
+									class="bi bi-plus-circle me-2"></i> Add Food Order
+							</a></li>
+							<li><a class="dropdown-item"
+								href="<%=ORSView.FOOD_ORDER_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Food Order List
+							</a></li>
+
+							<!-- Exam -->
+							<li><a class="dropdown-item" href="<%=ORSView.EXAM_CTL%>">
+									<i class="bi bi-plus-circle me-2"></i> Add Exam
+							</a></li>
+							<li><a class="dropdown-item"
+								href="<%=ORSView.EXAM_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Exam List
+							</a></li>
+
+							<!-- Product -->
+							<li><a class="dropdown-item" href="<%=ORSView.PRODUCT_CTL%>">
+									<i class="bi bi-plus-circle me-2"></i> Add Product
+							</a></li>
+							<li><a class="dropdown-item"
+								href="<%=ORSView.PRODUCT_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Product List
+							</a></li>
+
+						</ul></li>
+
+					<%
+					}
+					%>
 
 				</ul>
 

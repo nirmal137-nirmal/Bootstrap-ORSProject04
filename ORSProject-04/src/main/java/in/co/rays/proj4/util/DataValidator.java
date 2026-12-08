@@ -1,6 +1,5 @@
 package in.co.rays.proj4.util;
 
-
 import java.util.Date;
 
 // check input data enter by user is valid or not
@@ -195,4 +194,16 @@ public class DataValidator {
 
 	}
 
+	public static boolean isDouble(String val) {
+		if (isNotNull(val)) {
+			try {
+				double i = Double.parseDouble(val);
+				return true;
+			} catch (NumberFormatException e) {
+				return false;
+			}
+		} else {
+			return false;
+		}
+	}
 }

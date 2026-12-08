@@ -1,5 +1,6 @@
 in\co\rays\proj4\controller\CourseReportCtl.class
 in\co\rays\proj4\controller\ORSView.class
+in\co\rays\proj4\controller\ProductListCtl.class
 in\co\rays\proj4\exception\DatabaseException.class
 in\co\rays\proj4\controller\UserListCtl.class
 in\co\rays\proj4\controller\FoodOrderCtl.class
@@ -10,11 +11,13 @@ in\co\rays\proj4\bean\MarksheetBean.class
 in\co\rays\proj4\controller\BaseListCtl.class
 in\co\rays\proj4\util\EmailUtility$1.class
 in\co\rays\proj4\controller\GymMemberListCtl.class
+in\co\rays\proj4\model\ProductModel.class
 in\co\rays\proj4\controller\SubjectCtl.class
 in\co\rays\proj4\controller\RoleReportCtl.class
 in\co\rays\proj4\model\StudentModel.class
 in\co\rays\proj4\controller\LoginCtl.class
 in\co\rays\proj4\controller\StudentListCtl.class
+in\co\rays\proj4\controller\ProductCtl.class
 in\co\rays\proj4\controller\UserReportCtl.class
 in\co\rays\proj4\model\CollegeModel.class
 in\co\rays\proj4\test\TestBundle.class
@@ -23,6 +26,7 @@ in\co\rays\proj4\bean\StudentBean.class
 in\co\rays\proj4\model\FacultyModel.class
 in\co\rays\proj4\controller\CollegeReportCtl.class
 in\co\rays\proj4\controller\MarksheetCtl.class
+in\co\rays\proj4\bean\ProductBean.class
 in\co\rays\proj4\controller\FrontCtl.class
 in\co\rays\proj4\controller\FacultyReportCtl.class
 in\co\rays\proj4\model\CourseModel.class
@@ -61,6 +65,7 @@ in\co\rays\proj4\util\ServletUtility.class
 in\co\rays\proj4\exception\RecordNotFoundException.class
 in\co\rays\proj4\controller\UploadPhotoCtl.class
 in\co\rays\proj4\controller\FoodOrderListCtl.class
+in\co\rays\proj4\controller\ProductReportCtl.class
 in\co\rays\proj4\exception\ApplicationException.class
 in\co\rays\proj4\bean\GymMemberBean.class
 in\co\rays\proj4\model\FoodOrderModel.class

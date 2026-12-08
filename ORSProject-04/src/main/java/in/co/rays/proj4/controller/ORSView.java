@@ -33,8 +33,7 @@ public interface ORSView {
 	public String MY_PROFILE_VIEW = PAGE_FOLDER + "/MyProfileView.jsp";
 	public String FORGET_PASSWORD_VIEW = PAGE_FOLDER + "/ForgetPasswordView.jsp";
 	public String MARKSHEET_MERIT_LIST_VIEW = PAGE_FOLDER + "/MarksheetMeritListView.jsp";
-	public String PRODUCT_VIEW = PAGE_FOLDER + "/ProductView.jsp";
-	public String PRODUCT_LIST_VIEW = PAGE_FOLDER + "/ProductListView.jsp";
+	
 
 	// Module
 	public String EVENT_VIEW = PAGE_FOLDER + "/EventView.jsp";
@@ -48,6 +47,11 @@ public interface ORSView {
 	
 	public String EXAM_VIEW = PAGE_FOLDER + "/ExamView.jsp";
 	public String EXAM_LIST_VIEW = PAGE_FOLDER + "/ExamListView.jsp";
+	
+	
+	public String PRODUCT_VIEW = PAGE_FOLDER + "/ProductView.jsp";
+	public String PRODUCT_LIST_VIEW = PAGE_FOLDER + "/ProductListView.jsp";
+
 
 	public String ERROR_CTL = "/ctl/MarksheetCtl";
 
@@ -90,11 +94,13 @@ public interface ORSView {
 	public String GYM_MEMBER_LIST_CTL = APP_CONTEXT + "/ctl/GymMemberListCtl";
 
 	public String FOOD_ORDER_CTL = APP_CONTEXT + "/ctl/FoodOrderCtl";
-	public String FOOD_ORDER_LIST_CTL = APP_CONTEXT + "/ctl/FoodOrderListCtl";
-	
+	public String FOOD_ORDER_LIST_CTL = APP_CONTEXT + "/ctl/FoodOrderListCtl";	
 	
 	public String EXAM_CTL = APP_CONTEXT + "/ctl/ExamCtl";
 	public String EXAM_LIST_CTL = APP_CONTEXT + "/ctl/ExamListCtl";
+	
+	public String PRODUCT_CTL = APP_CONTEXT + "/ctl/ProductCtl";
+	public String PRODUCT_LIST_CTL = APP_CONTEXT + "/ctl/ProductListCtl";
 
 	public String STUDENT_REPORT_CTL = APP_CONTEXT + "/ctl/StudentReportCtl";
 	public String COLLEGE_REPORT_CTL = APP_CONTEXT + "/ctl/CollegeReportCtl";
@@ -104,10 +110,10 @@ public interface ORSView {
 	public String SUBJECT_REPORT_CTL = APP_CONTEXT + "/ctl/SubjectReportCtl";
 	public String MARKSHEET_REPORT_CTL = APP_CONTEXT + "/ctl/MarksheetReportCtl";
 	public String FACULTY_REPORT_CTL = APP_CONTEXT + "/ctl/FacultyReportCtl";
-	public String PRODUCT_CTL = APP_CONTEXT + "/ctl/ProductCtl";
-	public String PRODUCT_LIST_CTL = APP_CONTEXT + "/ctl/ProductListCtl";
+	
 	
 	public String EXAM_REPORT_CTL = APP_CONTEXT + "/ctl/ExamReportCtl";
+	public String PRODUCT_REPORT_CTL=APP_CONTEXT+"/ctl/ProductReportCtl";
 
 	public String COURSE_REPORT_VIEW = "/reports/CourseListReport.jrxml";
 	public String STUDENT_REPORT_VIEW = "/reports/StudentListReport.jrxml";
@@ -120,6 +126,7 @@ public interface ORSView {
 
 	// Module
 	public String EXAM_REPORT_VIEW = "/reports/ExamListReport.jrxml";
+	public String PRODUCT_REPORT_VIEW= "/reports/ProductListReport.jrxml";
 	
 
 	

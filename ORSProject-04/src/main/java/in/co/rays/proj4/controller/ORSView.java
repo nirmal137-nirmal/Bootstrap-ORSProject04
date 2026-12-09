@@ -51,7 +51,9 @@ public interface ORSView {
 	
 	public String PRODUCT_VIEW = PAGE_FOLDER + "/ProductView.jsp";
 	public String PRODUCT_LIST_VIEW = PAGE_FOLDER + "/ProductListView.jsp";
-
+	
+	public String VOTER_VIEW = PAGE_FOLDER + "/VoterView.jsp";
+	public String VOTER_LIST_VIEW = PAGE_FOLDER + "/VoterListView.jsp";
 
 	public String ERROR_CTL = "/ctl/MarksheetCtl";
 
@@ -98,9 +100,15 @@ public interface ORSView {
 	
 	public String EXAM_CTL = APP_CONTEXT + "/ctl/ExamCtl";
 	public String EXAM_LIST_CTL = APP_CONTEXT + "/ctl/ExamListCtl";
+	public String EXAM_REPORT_CTL = APP_CONTEXT + "/ctl/ExamReportCtl";
 	
 	public String PRODUCT_CTL = APP_CONTEXT + "/ctl/ProductCtl";
 	public String PRODUCT_LIST_CTL = APP_CONTEXT + "/ctl/ProductListCtl";
+	public String PRODUCT_REPORT_CTL=APP_CONTEXT+"/ctl/ProductReportCtl";
+	
+	public String VOTER_CTL = APP_CONTEXT + "/ctl/VoterCtl";
+	public String VOTER_LIST_CTL = APP_CONTEXT + "/ctl/VoterListCtl";
+	public String VOTER_REPORT_CTL=APP_CONTEXT + "/ctl/VoterReportCtl";
 
 	public String STUDENT_REPORT_CTL = APP_CONTEXT + "/ctl/StudentReportCtl";
 	public String COLLEGE_REPORT_CTL = APP_CONTEXT + "/ctl/CollegeReportCtl";
@@ -111,9 +119,6 @@ public interface ORSView {
 	public String MARKSHEET_REPORT_CTL = APP_CONTEXT + "/ctl/MarksheetReportCtl";
 	public String FACULTY_REPORT_CTL = APP_CONTEXT + "/ctl/FacultyReportCtl";
 	
-	
-	public String EXAM_REPORT_CTL = APP_CONTEXT + "/ctl/ExamReportCtl";
-	public String PRODUCT_REPORT_CTL=APP_CONTEXT+"/ctl/ProductReportCtl";
 
 	public String COURSE_REPORT_VIEW = "/reports/CourseListReport.jrxml";
 	public String STUDENT_REPORT_VIEW = "/reports/StudentListReport.jrxml";
@@ -127,6 +132,7 @@ public interface ORSView {
 	// Module
 	public String EXAM_REPORT_VIEW = "/reports/ExamListReport.jrxml";
 	public String PRODUCT_REPORT_VIEW= "/reports/ProductListReport.jrxml";
+	public String VOTER_REPORT_VIEW= "/reports/VoterListReport.jrxml";
 	
 
 	

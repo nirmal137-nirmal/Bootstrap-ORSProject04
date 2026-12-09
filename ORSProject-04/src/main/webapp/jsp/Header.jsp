@@ -677,6 +677,18 @@
 									class="bi bi-list-ul me-2"></i> Product List
 							</a></li>
 
+							<li><a class="dropdown-item" href="<%=ORSView.VOTER_CTL%>">
+
+									<i class="bi bi-plus-circle me-2"></i> Add Voter
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.VOTER_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Voter List
+
+							</a></li>
+
 						</ul></li>
 
 					<%

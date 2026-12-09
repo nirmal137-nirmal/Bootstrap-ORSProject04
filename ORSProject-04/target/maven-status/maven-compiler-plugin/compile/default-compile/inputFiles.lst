@@ -18,6 +18,7 @@ D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\FoodOrderListCtl.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\ExamListCtl.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\StudentReportCtl.java
+D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\bean\VoterBean.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\model\SubjectModel.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\MarksheetCtl.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\EventCtl.java
@@ -34,6 +35,7 @@ D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\util\DataVa
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\model\ExamModel.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\bean\GymMemberBean.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\ProductCtl.java
+D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\model\VoterModel.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\util\EmailBuilder.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\bean\SubjectBean.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\test\TestUserModel.java
@@ -41,6 +43,7 @@ D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\exception\ApplicationException.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\model\CollegeModel.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\UserCtl.java
+D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\VoterListCtl.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\FacultyCtl.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\BaseReportCtl.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\ForgetPasswordCtl.java
@@ -91,6 +94,7 @@ D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\LoginCtl.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\LanguageFilter.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\RoleCtl.java
+D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\VoterReportCtl.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\util\DataUtility.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\GymMemberCtl.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\test\TestFacultyModel.java
@@ -103,3 +107,4 @@ D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\model\Marks
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\test\TestCollegeModel.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\MarksheetReportCtl.java
 D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\test\TestBundle.java
+D:\BootStrap-Project 04\ORSProject-04\src\main\java\in\co\rays\proj4\controller\VoterCtl.java

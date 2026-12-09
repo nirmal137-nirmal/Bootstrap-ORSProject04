@@ -18,6 +18,7 @@ in\co\rays\proj4\model\StudentModel.class
 in\co\rays\proj4\controller\LoginCtl.class
 in\co\rays\proj4\controller\StudentListCtl.class
 in\co\rays\proj4\controller\ProductCtl.class
+in\co\rays\proj4\bean\VoterBean.class
 in\co\rays\proj4\controller\UserReportCtl.class
 in\co\rays\proj4\model\CollegeModel.class
 in\co\rays\proj4\test\TestBundle.class
@@ -50,6 +51,7 @@ in\co\rays\proj4\controller\WelcomeCtl.class
 in\co\rays\proj4\util\JDBCDataSource.class
 in\co\rays\proj4\test\TestSubjectModel.class
 in\co\rays\proj4\controller\SubjectListCtl.class
+in\co\rays\proj4\model\VoterModel.class
 in\co\rays\proj4\util\EmailBuilder.class
 in\co\rays\proj4\controller\MarksheetListCtl.class
 in\co\rays\proj4\controller\CourseCtl.class
@@ -73,6 +75,7 @@ in\co\rays\proj4\exception\DuplicateRecordException.class
 in\co\rays\proj4\test\TestSMTP.class
 in\co\rays\proj4\test\TestCourseModel.class
 in\co\rays\proj4\controller\EventReportCtl.class
+in\co\rays\proj4\controller\VoterListCtl.class
 in\co\rays\proj4\model\ExamModel.class
 in\co\rays\proj4\controller\CollegeListCtl.class
 in\co\rays\proj4\test\TestStudentModel.class
@@ -89,6 +92,7 @@ in\co\rays\proj4\controller\MarksheetMeritListCtl.class
 in\co\rays\proj4\controller\StudentReportCtl.class
 in\co\rays\proj4\controller\RoleListCtl.class
 in\co\rays\proj4\test\TestFacultyModel.class
+in\co\rays\proj4\controller\VoterReportCtl.class
 in\co\rays\proj4\controller\RoleCtl.class
 in\co\rays\proj4\controller\StudentCtl.class
 in\co\rays\proj4\bean\UserBean.class
@@ -102,5 +106,6 @@ in\co\rays\proj4\bean\CourseBean.class
 in\co\rays\proj4\controller\CourseListCtl.class
 in\co\rays\proj4\model\SubjectModel.class
 in\co\rays\proj4\bean\BaseBean.class
+in\co\rays\proj4\controller\VoterCtl.class
 in\co\rays\proj4\controller\EventListCtl.class
 in\co\rays\proj4\controller\FacultyCtl.class

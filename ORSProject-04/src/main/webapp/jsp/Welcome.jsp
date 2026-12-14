@@ -48,7 +48,7 @@
 						<div class="mt-2">
 
 							<span class="text-primary fs-4">
-								<%=ms.get("welcome.hello")%> <%=userBean.getFirstName() + " 😊 " %> !
+								<%=ms.get("welcome.hello")%> <%=userBean.getFirstName()  %> !
 							</span>
 
 						</div>

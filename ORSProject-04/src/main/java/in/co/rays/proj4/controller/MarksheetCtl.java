@@ -18,35 +18,73 @@ import jakarta.servlet.http.HttpServletRequest;
 public class MarksheetCtl extends BaseCtl<MarksheetBean, MarksheetModel> {
 
 	/**
-	 * Validates the required marksheet fields, including roll number and subject marks.
+	 * Validates the required marksheet fields, including roll number and subject
+	 * marks.
 	 *
 	 * @param request the HTTP request containing marksheet details
 	 * @return true if the required fields are valid; otherwise, false
-	 */
+	 *//*
+		 * @Override protected boolean validate(HttpServletRequest request) { boolean
+		 * pass = true;
+		 * 
+		 * if (DataValidator.isNull(request.getParameter("rollNo"))) {
+		 * request.setAttribute("rollNo", "roll no is required"); pass = false; }
+		 * 
+		 * 
+		 * if (DataValidator.isNull(request.getParameter("name"))) {
+		 * request.setAttribute("name", "name is required"); pass = false; }
+		 * 
+		 * 
+		 * if (!DataValidator.isInteger(request.getParameter("physics"))) {
+		 * request.setAttribute("physics", "Enter valid marks"); pass = false; } if
+		 * (DataValidator.isNull(request.getParameter("chemistry"))) {
+		 * request.setAttribute("chemistry", "Enter valid marks"); pass = false; } if
+		 * (DataValidator.isNull(request.getParameter("maths"))) {
+		 * request.setAttribute("maths", "Enter valid marks"); pass = false; }
+		 * 
+		 * return pass; }
+		 */
+
 	@Override
 	protected boolean validate(HttpServletRequest request) {
+
 		boolean pass = true;
 
 		if (DataValidator.isNull(request.getParameter("rollNo"))) {
-			request.setAttribute("rollNo", "roll no is required");
+			request.setAttribute("rollNo", "Roll No is required");
 			pass = false;
 		}
 
-		/*
-		 * if (DataValidator.isNull(request.getParameter("name"))) {
-		 * request.setAttribute("name", "name is required"); pass = false; }
-		 */
+		// Physics validation
+		String physics = request.getParameter("physics");
 
-		if (!DataValidator.isInteger(request.getParameter("physics"))) {
-			request.setAttribute("physics", "Enter valid marks");
+		if (!DataValidator.isInteger(physics)) {
+			request.setAttribute("physics", "Enter valid Physics marks");
+			pass = false;
+		} else if (Integer.parseInt(physics) < 0 || Integer.parseInt(physics) > 100) {
+			request.setAttribute("physics", "Physics marks must be between 0 and 100");
 			pass = false;
 		}
-		if (DataValidator.isNull(request.getParameter("chemistry"))) {
-			request.setAttribute("chemistry", "Enter valid marks");
+
+		// Chemistry validation
+		String chemistry = request.getParameter("chemistry");
+
+		if (!DataValidator.isInteger(chemistry)) {
+			request.setAttribute("chemistry", "Enter valid Chemistry marks");
+			pass = false;
+		} else if (Integer.parseInt(chemistry) < 0 || Integer.parseInt(chemistry) > 100) {
+			request.setAttribute("chemistry", "Chemistry marks must be between 0 and 100");
 			pass = false;
 		}
-		if (DataValidator.isNull(request.getParameter("maths"))) {
-			request.setAttribute("maths", "Enter valid marks");
+
+		// Maths validation
+		String maths = request.getParameter("maths");
+
+		if (!DataValidator.isInteger(maths)) {
+			request.setAttribute("maths", "Enter valid Maths marks");
+			pass = false;
+		} else if (Integer.parseInt(maths) < 0 || Integer.parseInt(maths) > 100) {
+			request.setAttribute("maths", "Maths marks must be between 0 and 100");
 			pass = false;
 		}
 
@@ -66,7 +104,7 @@ public class MarksheetCtl extends BaseCtl<MarksheetBean, MarksheetModel> {
 		bean.setId(DataUtility.getLong(request.getParameter("id")));
 		bean.setRollNo(DataUtility.getString(request.getParameter("rollNo")));
 		bean.setStudentId(DataUtility.getLong(request.getParameter("studentId")));
-		//bean.setName(DataUtility.getString(request.getParameter("name")));
+		// bean.setName(DataUtility.getString(request.getParameter("name")));
 		bean.setPhysics(DataUtility.getInt(request.getParameter("physics")));
 		bean.setChemistry(DataUtility.getInt(request.getParameter("chemistry")));
 		bean.setMaths(DataUtility.getInt(request.getParameter("maths")));

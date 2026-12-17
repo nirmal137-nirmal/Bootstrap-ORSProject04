@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Hospital List Report - Jaspersoft Studio 6.12.2 -->
+
+<jasperReport
+    xmlns="http://jasperreports.sourceforge.net/jasperreports"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd"
+    name="HospitalListReport"
+    pageWidth="595"
+    pageHeight="842"
+    columnWidth="555"
+    leftMargin="20"
+    rightMargin="20"
+    topMargin="20"
+    bottomMargin="20">
+
+    <!-- Report Fields: HospitalBean properties -->
+
+    <field name="patientId" class="java.lang.String"/>
+    <field name="name" class="java.lang.String"/>
+    <field name="age" class="java.lang.Integer"/>
+    <field name="bloodGroup" class="java.lang.String"/>
+    <field name="disease" class="java.lang.String"/>
+
+    <!-- Title -->
+
+    <title>
+        <band height="60">
+            <staticText>
+                <reportElement
+                    x="150" y="10"
+                    width="255" height="35"/>
+                <textElement
+                    textAlignment="Center"
+                    verticalAlignment="Middle">
+                    <font size="18" isBold="true"/>
+                </textElement>
+                <text><![CDATA[Hospital List Report]]></text>
+            </staticText>
+        </band>
+    </title>
+
+    <!-- Column Headers -->
+
+    <columnHeader>
+        <band height="30">
+
+            <staticText>
+                <reportElement x="0" y="0" width="111" height="30"/>
+                <textElement verticalAlignment="Middle"/>
+                <text><![CDATA[Patient ID]]></text>
+            </staticText>
+
+            <staticText>
+                <reportElement x="111" y="0" width="111" height="30"/>
+                <textElement verticalAlignment="Middle"/>
+                <text><![CDATA[Patient Name]]></text>
+            </staticText>
+
+            <staticText>
+                <reportElement x="222" y="0" width="111" height="30"/>
+                <textElement verticalAlignment="Middle"/>
+                <text><![CDATA[Age]]></text>
+            </staticText>
+
+            <staticText>
+                <reportElement x="333" y="0" width="111" height="30"/>
+                <textElement verticalAlignment="Middle"/>
+                <text><![CDATA[Blood Group]]></text>
+            </staticText>
+
+            <staticText>
+                <reportElement x="444" y="0" width="111" height="30"/>
+                <textElement verticalAlignment="Middle"/>
+                <text><![CDATA[Disease]]></text>
+            </staticText>
+
+        </band>
+    </columnHeader>
+
+    <!-- Hospital Data -->
+
+    <detail>
+        <band height="25">
+
+            <textField>
+                <reportElement x="0" y="0" width="111" height="25"/>
+                <textElement verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{patientId}]]></textFieldExpression>
+            </textField>
+
+            <textField>
+                <reportElement x="111" y="0" width="111" height="25"/>
+                <textElement verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{name}]]></textFieldExpression>
+            </textField>
+
+            <textField>
+                <reportElement x="222" y="0" width="111" height="25"/>
+                <textElement verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{age}]]></textFieldExpression>
+            </textField>
+
+            <textField>
+                <reportElement x="333" y="0" width="111" height="25"/>
+                <textElement verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{bloodGroup}]]></textFieldExpression>
+            </textField>
+
+            <textField>
+                <reportElement x="444" y="0" width="111" height="25"/>
+                <textElement verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{disease}]]></textFieldExpression>
+            </textField>
+
+        </band>
+    </detail>
+
+    <!-- Page Footer -->
+
+    <pageFooter>
+        <band height="25">
+            <textField>
+                <reportElement x="450" y="0" width="105" height="20"/>
+                <textElement textAlignment="Right"/>
+                <textFieldExpression><![CDATA["Page " + $V{PAGE_NUMBER}]]></textFieldExpression>
+            </textField>
+        </band>
+    </pageFooter>
+
+</jasperReport>

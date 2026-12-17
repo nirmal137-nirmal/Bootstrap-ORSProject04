@@ -1,5 +1,6 @@
 package in.co.rays.proj4.util;
 
+
 import java.util.Date;
 
 // check input data enter by user is valid or not
@@ -109,6 +110,17 @@ public class DataValidator {
 		}
 	}
 
+	public static boolean isMarksValue(String val) {
+
+		int marks = DataUtility.getInt(val);
+
+		if (marks > 0 && marks <= 100) {
+			return true;
+		} else {
+			return false;
+		}
+	}
+
 	/**
 	 * Checks if value is valid Phone No.
 	 * 
@@ -169,7 +181,7 @@ public class DataValidator {
 
 		int age = today.getYear() - enterDate.getYear();
 
-		if (age > 18 && isNotNull(val)) {
+		if (age >= 18 && isNotNull(val)) {
 			return true;
 		} else {
 			return false;
@@ -188,22 +200,23 @@ public class DataValidator {
 		}
 	}
 
-	public static void main(String[] args) {
-		System.out.println("Not Null  " + isNotNull("ABC"));
-		System.out.println(isNull(""));
-
-	}
-
 	public static boolean isDouble(String val) {
+
 		if (isNotNull(val)) {
 			try {
-				double i = Double.parseDouble(val);
+				Double.parseDouble(val);
 				return true;
 			} catch (NumberFormatException e) {
 				return false;
 			}
-		} else {
-			return false;
 		}
+
+		return false;
+	}
+
+	public static void main(String[] args) {
+		System.out.println("Not Null  " + isNotNull("ABC"));
+		System.out.println(isNull(""));
+
 	}
 }

@@ -289,22 +289,6 @@ public class MarksheetModel extends BaseModel<MarksheetBean> {
 		return list;
 	}
 
-	private void validateMarks(MarksheetBean bean) throws ApplicationException {
-
-		if (bean.getPhysics() < 0 || bean.getPhysics() > 100) {
-			throw new ApplicationException("Physics marks must be between 0 and 100");
-		}
-
-		if (bean.getChemistry() < 0 || bean.getChemistry() > 100) {
-			throw new ApplicationException("Chemistry marks must be between 0 and 100");
-		}
-
-		if (bean.getMaths() < 0 || bean.getMaths() > 100) {
-			throw new ApplicationException("Maths marks must be between 0 and 100");
-		}
-	}
-
-
 	/**
 	 * Finds a marksheet record using its roll number.
 	 *

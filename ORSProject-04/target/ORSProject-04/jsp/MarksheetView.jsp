@@ -170,6 +170,12 @@
 										placeholder="Enter existing Student ID">
 
 								</div>
+								
+									<div class="text-danger small mt-1">
+
+									<%=ServletUtility.getErrorMessage("studentId", request)%>
+
+								</div>
 
 							</div>
 

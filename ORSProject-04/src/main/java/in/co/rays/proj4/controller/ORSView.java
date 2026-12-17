@@ -54,6 +54,9 @@ public interface ORSView {
 	
 	public String VOTER_VIEW = PAGE_FOLDER + "/VoterView.jsp";
 	public String VOTER_LIST_VIEW = PAGE_FOLDER + "/VoterListView.jsp";
+	
+	public String HOSPITAL_VIEW = PAGE_FOLDER + "/HospitalView.jsp";
+	public String HOSPITAL_LIST_VIEW = PAGE_FOLDER + "/HospitalListView.jsp";
 
 	public String ERROR_CTL = "/ctl/MarksheetCtl";
 
@@ -109,6 +112,11 @@ public interface ORSView {
 	public String VOTER_CTL = APP_CONTEXT + "/ctl/VoterCtl";
 	public String VOTER_LIST_CTL = APP_CONTEXT + "/ctl/VoterListCtl";
 	public String VOTER_REPORT_CTL=APP_CONTEXT + "/ctl/VoterReportCtl";
+	
+	public String HOSPITAL_CTL = APP_CONTEXT + "/ctl/HospitalCtl";
+	public String HOSPITAL_LIST_CTL = APP_CONTEXT + "/ctl/HospitalListCtl";
+	public String HOSPITAL_REPORT_CTL = APP_CONTEXT + "/ctl/HospitalReportCtl";
+	
 
 	public String STUDENT_REPORT_CTL = APP_CONTEXT + "/ctl/StudentReportCtl";
 	public String COLLEGE_REPORT_CTL = APP_CONTEXT + "/ctl/CollegeReportCtl";
@@ -133,6 +141,7 @@ public interface ORSView {
 	public String EXAM_REPORT_VIEW = "/reports/ExamListReport.jrxml";
 	public String PRODUCT_REPORT_VIEW= "/reports/ProductListReport.jrxml";
 	public String VOTER_REPORT_VIEW= "/reports/VoterListReport.jrxml";
+	public String HOSPITAL_REPORT_VIEW = "/reports/HospitalListReport.jrxml";
 	
 
 	

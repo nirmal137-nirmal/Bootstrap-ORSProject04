@@ -39,9 +39,15 @@ public class UserRegistrationCtl extends BaseCtl<UserBean, UserModel> {
 		if (DataValidator.isNull(request.getParameter("firstName"))) {
 			request.setAttribute("firstName", "firstName is required");
 			pass = false;
+		} else if (!DataValidator.isName(request.getParameter("firstName"))) {
+			request.setAttribute("firstName", "firstName must contain alphabates");
+			pass = false;
 		}
 		if (DataValidator.isNull(request.getParameter("lastName"))) {
 			request.setAttribute("lastName", "lastName is required");
+			pass = false;
+		}else if (!DataValidator.isName(request.getParameter("lastName"))) {
+			request.setAttribute("lastName", "lastName must contain alphabates");
 			pass = false;
 		}
 		if (DataValidator.isNull(request.getParameter("login"))) {
@@ -53,6 +59,9 @@ public class UserRegistrationCtl extends BaseCtl<UserBean, UserModel> {
 		}
 		if (DataValidator.isNull(request.getParameter("password"))) {
 			request.setAttribute("password", "password is required");
+			pass = false;
+		} else if (!DataValidator.isPassword(request.getParameter("password"))) {
+			request.setAttribute("password", "password is invalid formate or invalid lenght");
 			pass = false;
 		}
 		if (DataValidator.isNull(request.getParameter("confirmPassword"))) {
@@ -66,7 +75,11 @@ public class UserRegistrationCtl extends BaseCtl<UserBean, UserModel> {
 		if (DataValidator.isNull(request.getParameter("dob"))) {
 			request.setAttribute("dob", "dob is required");
 			pass = false;
+		} else if (!DataValidator.isAge(request.getParameter("dob"))) {
+			request.setAttribute("dob", "age should be greater than 18");
+			pass = false;
 		}
+
 		if (!request.getParameter("password").equals(request.getParameter("confirmPassword"))
 				&& !"".equals(request.getParameter("confirmPassword"))) {
 			request.setAttribute("confirmPassword", "Confirm  Password  should not be matched.");
@@ -103,8 +116,8 @@ public class UserRegistrationCtl extends BaseCtl<UserBean, UserModel> {
 	}
 
 	/**
-	 * Processes the user registration form submission and forwards the request
-	 * to the registration view with the appropriate status message.
+	 * Processes the user registration form submission and forwards the request to
+	 * the registration view with the appropriate status message.
 	 *
 	 * @param request  the HTTP request containing registration details
 	 * @param response the HTTP response used to forward the request

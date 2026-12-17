@@ -689,6 +689,19 @@
 
 							</a></li>
 
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.HOSPITAL_CTL%>"> <i
+									class="bi bi-plus-circle me-2"></i> Add Patient
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.HOSPITAL_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Patient List
+
+							</a></li>
+
 						</ul></li>
 
 					<%

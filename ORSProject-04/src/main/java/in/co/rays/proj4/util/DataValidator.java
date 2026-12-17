@@ -20,16 +20,16 @@ public class DataValidator {
 	}
 
 	public static boolean isInteger(String val) {
-		if (isNotNull(val)) {
-			try {
-				int i = Integer.parseInt(val);
-				return true;
-			} catch (NumberFormatException e) {
-				return false;
-			}
-		} else {
-			return false;
-		}
+	    if (isNotNull(val)) {
+	        try {
+	            int i = Integer.parseInt(val);
+	            return true;
+	        } catch (NumberFormatException e) {
+	            return false;
+	        }
+	    } else {
+	        return false;
+	    }
 	}
 
 	public static boolean isLong(String val) {
@@ -174,19 +174,27 @@ public class DataValidator {
 		}
 	}
 
-	public static boolean isAge(String val) {
 
-		Date today = new Date();
-		Date enterDate = DataUtility.getDate(val);
+public static boolean isAge(String val) {
 
-		int age = today.getYear() - enterDate.getYear();
+    if (isNotNull(val)) {
+        try {
+            int age = Integer.parseInt(val);
 
-		if (age >= 18 && isNotNull(val)) {
-			return true;
-		} else {
-			return false;
-		}
-	}
+            if (age > 18) {
+                return true;
+            } else {
+                return false;
+            }
+
+        } catch (NumberFormatException e) {
+            return false;
+        }
+    }
+
+    return false;
+}
+
 
 	public static boolean isMobileNo(String val) {
 

@@ -48,6 +48,7 @@ public class HospitalModel extends BaseModel<HospitalBean> {
 
 		return bean.getId();
 	}
+	
 
 	@Override
 	public void update(HospitalBean bean) throws ApplicationException, DuplicateRecordException {
@@ -109,6 +110,7 @@ public class HospitalModel extends BaseModel<HospitalBean> {
 			}
 		}
 
+		
 		return sql.toString();
 	}
 
@@ -117,11 +119,13 @@ public class HospitalModel extends BaseModel<HospitalBean> {
 		return bean;
 	}
 
+	
 	@Override
 	public String getTable() {
 		return "st_hospital";
 	}
 
+	
 	@Override
 	public HospitalBean getBean() {
 		return new HospitalBean();

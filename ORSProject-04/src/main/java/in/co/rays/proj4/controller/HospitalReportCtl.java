@@ -14,6 +14,7 @@ public class HospitalReportCtl extends BaseReportCtl<HospitalBean> {
 	/**
 	 * Fetches all Patient data from the database.
 	 *
+	 *
 	 * @return list of all {@link CollegeBean} records
 	 */
 	public List<HospitalBean> getList() {
@@ -26,7 +27,6 @@ public class HospitalReportCtl extends BaseReportCtl<HospitalBean> {
 
 	/**
 	 * Returns the JRXML template path for the list report.
-	 *
 	 * @return {@link ORSView#HOSPITAL_REPORT_VIEW}
 	 */
 	public String getView() {

@@ -12,7 +12,9 @@ import jakarta.servlet.http.HttpServletRequest;
  * validates patient details, populates the HospitalBean, and provides the model
  * and view for hospital operations.
  *
- * @author Abhay Malve
+ * @author Nirmal Fayake
+ * 
+ * 
  * @version 1.0
  */
 @WebServlet("/ctl/HospitalCtl")
@@ -70,6 +72,7 @@ public class HospitalCtl extends BaseCtl<HospitalBean, HospitalModel> {
 	/**
 	 * Populates the HospitalBean with patient information received from the HTTP
 	 * request.
+	 *
 	 *
 	 * @param request HTTP servlet request
 	 * @return populated HospitalBean object

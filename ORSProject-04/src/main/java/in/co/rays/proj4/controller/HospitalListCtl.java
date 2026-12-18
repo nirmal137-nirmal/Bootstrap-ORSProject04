@@ -10,7 +10,9 @@ import jakarta.servlet.http.HttpServletRequest;
  * HospitalListCtl handles the listing and searching of hospital patient records.
  * It extends BaseListCtl to provide common list controller functionality.
  *
- * @author Abhay Malve
+ * @author Nirmal Fayake
+ * 
+ * 
  * @version 1.0
  */
 @WebServlet("/ctl/HospitalListCtl")

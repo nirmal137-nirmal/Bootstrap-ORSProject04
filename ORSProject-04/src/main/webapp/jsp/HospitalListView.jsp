@@ -77,6 +77,7 @@
 					</div>
 					
 					
+					
                     <!-- Success Message -->
 
                     <%
@@ -113,6 +114,7 @@
                     <%
                     }
                     %>
+
 
 
                     <!-- Hidden Fields -->
@@ -158,6 +160,7 @@
                                 </div>
 
                             </div>
+                            
 
 
                             <!-- Search by Blood Group-->
@@ -185,6 +188,7 @@
                             </div>
 
 
+
                             <!-- Search Button -->
 
                             <div class="col-md-2">
@@ -200,6 +204,7 @@
                         </div>
 
                     </div>
+                    
 
 
                     <!-- Student Table -->
@@ -239,6 +244,7 @@
                                 </tr>
 
                             </thead>
+                            
 
 
                             <!-- Table Body -->

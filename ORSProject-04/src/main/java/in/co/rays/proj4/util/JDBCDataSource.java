@@ -35,8 +35,8 @@ public final class JDBCDataSource { // make class final - singleton class child 
 			// jayegi
 			cpds.setMaxPoolSize(30); // total connetion 30 hai 30 ke bad koi aata hai to wait krega server down hoga
 										// new connection ke liye
-			cpds.setMinPoolSize(5); // 10 maintain krr ke chalega connection
-			cpds.setAcquireIncrement(5);// 10 - 10 se badiya, ek user aya fr bhi 10 connection milege
+			cpds.setMinPoolSize(5); // 5 maintain krr ke chalega connection
+			cpds.setAcquireIncrement(5);// 5 - 57 se badiya, ek user aya fr bhi 10 connection milege
 			cpds.setInitialPoolSize(5); // application open kri to 5 connection mil jayege
 
 		} catch (Exception e) {

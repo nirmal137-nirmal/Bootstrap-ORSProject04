@@ -65,7 +65,7 @@ public class UploadPhotoCtl extends HttpServlet {
 
 			if (file.exists()) {
 
-				response.setContentType(getServletContext().getMimeType(file.getName()));
+				response.setContentType(getServletContext().getMimeType(file.getName())); // image ka content type contain krti hai
 
 				InputStream in = new java.io.FileInputStream(file);
 				OutputStream out = response.getOutputStream();

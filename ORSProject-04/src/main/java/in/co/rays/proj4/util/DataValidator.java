@@ -114,7 +114,7 @@ public class DataValidator {
 
 		int marks = DataUtility.getInt(val);
 
-		if (marks > 0 && marks <= 100) {
+		if (marks >= 0 && marks <= 100) {
 			return true;
 		} else {
 			return false;

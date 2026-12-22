@@ -38,9 +38,11 @@
 	map.put("O-", "O Negative");
 	%>
 
+
 	<jsp:useBean id="bean" class="in.co.rays.proj4.bean.HospitalBean"
 		scope="request">
 	</jsp:useBean>
+
 
 
 	<form action="<%=ORSView.HOSPITAL_CTL%>" method="post">
@@ -63,6 +65,7 @@
 								style="font-size: 42px;"></i>
 
 						</div>
+
 
 						<h3 class="fw-bold text-dark mb-0">
 
@@ -109,6 +112,7 @@
 					<%
 					}
 					%>
+					
 
 
 					<!-- Patient Form -->
@@ -149,6 +153,7 @@
 								</div>
 
 							</div>
+							
 
 
 							<!-- Voter Name -->
@@ -178,6 +183,7 @@
 								</div>
 
 							</div>
+							
 
 
 							<!-- Age -->
@@ -207,6 +213,7 @@
 								</div>
 
 							</div>
+							
 
 
 							<!-- blood Group -->
@@ -236,6 +243,7 @@
 								</div>
 
 							</div>
+							
 
 
 							<!-- Disease -->

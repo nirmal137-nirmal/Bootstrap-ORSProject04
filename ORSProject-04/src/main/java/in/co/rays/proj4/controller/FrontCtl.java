@@ -54,6 +54,7 @@ public class FrontCtl implements Filter {
 			throws IOException, ServletException {
 
 		HttpServletRequest req = (HttpServletRequest) request;
+		
 		HttpServletResponse res = (HttpServletResponse) response;
 
 		HttpSession session = req.getSession();
